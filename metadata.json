@@ -1,0 +1,6 @@
+{
+  "name": "2D RPG Game & Level Editor",
+  "description": "2D side-view platformer & RPG level editor with Geometry Dash style toolbar, gravity physics, spring jump pads, custom pixel sprite drawer, hitbox collision system, and smooth camera tracking playtest mode.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
